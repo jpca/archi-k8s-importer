@@ -1,9 +1,6 @@
 # K8S Importer
 
-This is an extension to [Archi](https://www.archimatetool.com/) that import Kubernetes cluster deployment data into an Archi model. 
-
-The source code for K8sImporter is freely available at GitHub, with a ready-to-go drop-in Archi plug-in of first release. Latest releases
-with additional resources will be available for contributors.
+This is a plugin to [Archi](https://www.archimatetool.com/) that import Kubernetes cluster deployment data into an Archi model. 
 
 Kubernetes to Archi conversion choices are described in [Archimate Community Discussion on Archimate and Kubernetes concepts mapping](https://community.opengroup.org/archimate-community/home/-/issues/102) and this [Google Sheet link](https://docs.google.com/spreadsheets/d/1vwkXa40-TxS_2JogJvwd8W8zHp63_kQuWfzwxYBekWc/edit?usp=sharing).
 
@@ -78,24 +75,6 @@ and design views as you need
 ![wordpress-custom-view](img/wordpress-custom-view.png)
 
 *(here the EndUser and WebBrowser and related links where the only elements created manually, the kubernetes cluster name is based on [archi-k8s-importer-config.yaml](archi-k8s-importer-config.yaml) configuration)*
-
-## Editions
-
-K8sImporter is available in two editions:
-
-- **Free Edition (Open Source)**
-  Licensed under Apache 2.0
-
-  → see [FREE-EDITION.md](./FREE-EDITION.md)
-
-  Community contributions like documentation, tests, fixes, new features and improvements are welcome.
-  By contributing, you agree that your contributions will be licensed under
-  the same Apache 2.0 License.
-
-  → see [CONTRIBUTING.md](./CONTRIBUTING.md)
-
-- **Premium Edition (Commercial)**
-  Additional features and support available
 
 ## Disclaimer
 
